@@ -1,0 +1,38 @@
+{
+  "format": "catalogo-m3u-v2",
+  "created_at": "2026-12-11T00:14:43Z",
+  "movies": [],
+  "series": [
+    {
+      "title": "Toy Boy",
+      "poster": "http://image.tmdb.org/t/p/w1280/iCoZYStfH4oPOBpbC3U6lrUgr3A.jpg",
+      "background": "",
+      "cinemeta_id": "",
+      "seasons": [
+        {
+          "number": 1,
+          "episodes": [
+            {
+              "number": 5,
+              "title": "Toy Boy S01E05",
+              "thumbnail": "",
+              "url": "http://lively-moon-4c4c.dasdqw3r4t56u65yerwewd.workers.dev/t/1796956796.d482d9ac73ebf35af9ce2edf2e7bc17983819a9f0ac0a32d73a957fdd3c79042/u/Bhruno-VODFULL/e1.dy5uBB6DOoZAbBLO2ILOoakPgI_FnWGnBZUNPfGAdZKVCRjikM6FQ2VJcGaAnY2qebluCcEM3VuBXWz6PaunkA"
+            },
+            {
+              "number": 6,
+              "title": "Toy Boy S01E06",
+              "thumbnail": "",
+              "url": "http://lively-moon-4c4c.dasdqw3r4t56u65yerwewd.workers.dev/t/1796956771.8619c35f52b6a1c907bc72f4f80a58f916f56572910a92f121696ce5499849e2/u/Bhruno-VODFULL/e1.QcjK6qjY9Cvb1VT554mbX7rWhZ_tfq32G68lM1BPefQtA7WP30aFckO4J-uyJPvLiSw9cnxD7UBE3J2piLq4WA"
+            },
+            {
+              "number": 7,
+              "title": "Toy Boy S01E07",
+              "thumbnail": "",
+              "url": "http://lively-moon-4c4c.dasdqw3r4t56u65yerwewd.workers.dev/t/1796956181.68b10d792ef7107506372338c0382f49f6af5ebbf10d4990a1b168556108a528/u/Bhruno-VODFULL/e1.EnNI1JiPBm5foDlLinOJ0IRrdg6I17b_xr_FZzTLa4LXCKCAIeklRnSh5jlrhicJijmvC-OznQlX3VRpZJDjQw"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
