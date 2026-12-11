@@ -1,17 +1,320 @@
 {
   "format": "catalogo-m3u-v2",
-  "created_at": "2026-12-11T00:14:43Z",
-  "movies": [],
+  "created_at": "2026-12-11T00:41:40Z",
+  "movies": [
+    {
+      "title": "A&E HD",
+      "poster": "https://i.ibb.co/9qdJ6cx/AE.png",
+      "background": "",
+      "thumbnail": "",
+      "cinemeta_id": "",
+      "url": "http://163.176.129.162:80/auth/TCySYlHRH_TmWfaaGgfS291PdBbQyltfSvFAExI36TSu3U5WNz7IHbNC1S-U1AJWK5DJPh3ZZyHoZECX78ZiATgELQw02-PYNlb_QlBaGMlpf3xeRO2CNH6yxhFuKZJRwu01jGUX6h6IOuqDJwV2C9opPnu_S24_5LyGSNdPfu6YK39XaOVPaDDTWUCkU51s2v2cW1HDexu_qz4t-P0r9Pwztt2Cq0RLeoXohkymqjVEGt1lwXJ12zijcoRl8sVGB2smk511tq27suVtjOPbdH3f407hCPYLgxh1kuO9c0R751N05vRPXSx9zakG2cACAALrCKZGnDv0_01jXI4-O0cY91_Hqcn5bPFEG2QiB0b_dKwf1NUrMEFA4mUba7RuYyqMTOOv8_BUtmVKQ_cja3xUEE37wcWkVcVszwlLyLARwOkd8qV7iacp8sUu4vhTbvch8VkMuPU13PjpIV8PNUhkMvySPwJNore0CpeuMN4Vh3hY8PbH_sadM_O2LkRxhS_FeymT37Q5BlR_N0vxKCX2Z2-l3eQi-to5HiP9GrWAF-VLCWUjJCceGsfxjeB3T-N2ML_epaci0LMtgM2SI-3DnwbXHsMdWzNgxaF5HKMYksDvliiXVS81wANR4I_mxcDofhv5Y45D9CmZmxvmm2LKlDI15mwiFBYz923wa0NlDYQCI8sAk1PiV503OnjYcme0TrcioqYh8PIAS_8_X-GKqH6fgEC8V0AMolxqbOA"
+    },
+    {
+      "title": "A&E SD",
+      "poster": "https://i.ibb.co/9qdJ6cx/AE.png",
+      "background": "",
+      "thumbnail": "",
+      "cinemeta_id": "",
+      "url": "http://163.176.129.162:80/auth/TCySYlHRH_TmWfaaGgfS28Hhus32kAsIbUIJvQHytHspCxwo4Ac69DuJly_MDA_d-C5W8JenL7gh6dL213bO9D6cDzJqTXRt2pMJexi5A5CoZt7ns-UHY9mi_bokr4oLE1ULxMywFXg8DxkY3plPteS9V6QFxpXk54GraEtiy1ojI0wkIyHZm0umEtGGojsaB-64mAnJ91wtLCXAkSM7r9cWAFS3JxQUhulCFPqW1Uzi59tIdxp2Yc4dC9cq66Ce6-tecml76jzzxn2YK7OKogLmApQfU0MPjJlvbzxoJdZ6NE46ULr-0Z52J096tmvzbaeyM-pFteQD8DaqtilXDzS2gQxmeOjlSQwUVpcQWjn2rhNO59jWstd7I4QwIkKLeRHeYV_20plgYKHcj4Kgns_OwkZjU1R2aczF6CQg0d54Vq3JNPtyCOyWDtUojAvr1akvx0JHqQrZsLl4g6np3F8NsH9HtZs8xQzQckQG-6HaQbTRNWe2JasxLqaszlubkhT0zV3dU4YXWQ4QHzhFo7aed9p0YocFMI9AC9ZjNWKtX9bGws-sXppOO4mKwZfsNTrzR-H_vbmnKKe91iNhzScjHdmC-hC72Z8W3sOhFVqE5Kc11ocgWp-Ov803tcaa4xLwC2njFx1pun5kv31PWc7iHvTSD2J3dpDUpQ_AgEYqW6U3XUH2lkCy0De6FZKdOMfGh7t5af6CfMAmOzOW9ST4Y_go8z5ttz7ZZ6bY5fU"
+    },
+    {
+      "title": "AMC FHD",
+      "poster": "https://i.ibb.co/48x6N7R/AMC.png",
+      "background": "",
+      "thumbnail": "",
+      "cinemeta_id": "",
+      "url": "http://163.176.129.162:80/auth/TCySYlHRH_TmWfaaGgfS27TOtF6D2l9v_adhmnPtNvo0KQtC54mXHEW3-7uWNMSmRsQrgULzdIo0SPsdYNy32tjaGOE-N_H4N1Cp4G4Wwy3wLaaS8NK9x2KPVxaWadpnPLbrq_WgLkaS3WtJwsPITAmllYfD_qkh3MFIjGhdd3rzHGfyhdnXUjtmAyCbx_NvJovsH7VdUVwcGd6XTpOay2dnXJaMAMDjAYv7Fr09IWMB-TKajzajKJ2lxKbq27rMk07v-_SV11oH36xQJ_aoA1ZmZs8HS7LSbRuWyC_K8YPTTpCk31tlEG2tEMulUW1FHoq8OKWpTol2W7ackPenMzKNFKIWuDXWpmX7Q6if9p5fQerzGL3PzMZqz4EQuyh8X_-yu0jDJs1SZLJM583BpOnxLpzqmBjQO4UOT8clm15ptOEvrFsFVDESjGWfQUjhLsMMLKk7K8TdVplOpPCMkJ3XcGJG3ZdkYh7fVo42TtxKMjKQedUeTXfNJZlhuZeDuH3zNUlHxepc1sVTw5Z85GZszcLMkfdSJT1eYLo38ssIyyF61AZV71PAZ44LelyE0iWnE6B7W9dr1npDw4GC2WA66CZZseWK48AB5vrmz1XMEJxspdQ_V-qfNrg-zFlElilmuy59t6LxZ5AjriNzRj1wh-TPxOgmdKu0errtFF1IwtUDLNLYzenrAAhiQ8IAyyx8z68dAmROP2SQ1-JgRzRsnGv-bog_3d_kHvzeLGY"
+    },
+    {
+      "title": "AMC SD",
+      "poster": "https://i.ibb.co/48x6N7R/AMC.png",
+      "background": "",
+      "thumbnail": "",
+      "cinemeta_id": "",
+      "url": "http://163.176.129.162:80/auth/TCySYlHRH_TmWfaaGgfS2yeorSgjwSy1WVhl8KBKZMjhZ8Z3hTWPY6m7BtVGFCtdnJrkk0A714vWWl-Nf6SXOgTj31Nsx5XEfBYimA3BNiRCN458LgV1HJbs1X-ugBr7-m81ksyuNVwJYh2Da4JRIet5RkMKVCE8wBn_cYhyN3UwvhnyET-4nkIqjU2tphj1Vnc3O1lZD_fTszGAWcn7qgoYgWn0P6axg6P1YZfJZUTNZnlC9t3clh0kVDHrQcBYDe7-IWXASoH8l3EfUyWsd9rdNqw_rPUF_WT3ciAkVoopeVFmYDQ5Gt7EaC77pQqSnhNw0sKVWGEYTqeD7VI_UrfPVoLQBoz4G0HESvf2D660mOwojecIVtdiIlOigkB0mpqshqsSh1F7hWiHWql3tRQ21zvCNGbUV8fUJvyioIVzik1oC0AVmClhA4QkR-i2BMgbHKmx1vaKAv0b5uv61duOF0mb86mqdTpbctDVQLUF-1DKmVWVdztMUDX5QgplPjHd1eiQCF75p47MqLMOrJeTvM-ktCqRTTi5tFXlChyEHlqdriKsxAeIrq7COYWR9PQ0negoX97dH6UKYUSzTxKuW1TdHETQGGDSi2t2L0jvNg4CQMYHs9RmpDz8rF_nu1Vr1tSTzH6ZHfbp4a1pfQv4n9JZYi1HNCskyulqGm087otYCEULM2rvTfKOk1qRetNLKMtdMpYC0JfPL0T9h_BM8YetniHK0kZ-NfjbZoo"
+    },
+    {
+      "title": "AXN FHD",
+      "poster": "https://i.ibb.co/Nn2z4TP/AXN.png",
+      "background": "",
+      "thumbnail": "",
+      "cinemeta_id": "",
+      "url": "http://163.176.129.162:80/auth/TCySYlHRH_TmWfaaGgfS257oY_RdhHVy2ZpFXDGvB1Zg7fNzleNgUDZvlnWQwWgAQczRLgdEjz7RwuYQMMsMKhXh7PtEgPa2JFery-rFSKPHEXSLvNA9ZfJnQtx3cSYYttVzXLntEgIsq9ErvHJVz5D7swDLLXaeVPXNyTMkRXHutCqa3l3WdRW2vsXtqrs3eFNl81hNgiy6FscFJb28dzW9rAO5QsXSibJqp__-hZ5vpKrSzYAS0m9MblbpT4nTpuhtKgmjiWtKt1QUx0BBiEMxy-snTdA_CLysi_E19uOWYQ17elf5kjc578sFO_lJ9L6T4SxYbhBiTkx2BlEKYaxBC721XFMekjgJSiZ941XhkUAPc1Fck0CETuExlEW21w57K1VRTeU3KsQO0gc7QQVRZHMUjB2wJPVzq09yc80rrN_GRzsYedbcDfGPAW15BVunRe65ShhXwb8C_iukOeeg_GmL8cnKSSb2Hc0JUTbpd_lnJa8CeB1PJ5l46WH3GsPgHqdJPxfn0PpS2a-UyvjGZsO4n_3aLARd-1r4CVL9LO-P6j3dD_xkNswlmOayoms_dALkxjxrPUDMkIxM5kxXIUQ1dVnl3dZTcqvEbfFHM7Cjb0LGfSQAIESRysSrvjBFwn_IJLUTztzYVSSVIKHe_AjzQIC8K6mmRTDlwm9som2vexIGXcLFxxnnt5vbxuRe1XTc2OzwS4F-wJPmtCyNJuVgVbmHU4N4fpAFnvY"
+    },
+    {
+      "title": "AXN HD",
+      "poster": "https://i.ibb.co/Nn2z4TP/AXN.png",
+      "background": "",
+      "thumbnail": "",
+      "cinemeta_id": "",
+      "url": "http://147.15.25.65:80/auth/TCySYlHRH_TmWfaaGgfS21CviFVYO_kXBvk8An4GEa7dbEM5x1V7VP9YOB159dE6fC6COyMNAUNjuV2yq60gMcTk_pXL72phTAjZ-W8-v84TjVig68hObDz5tv0_v4BDNIhe-70aivWyda1QaCyb1QJkbzOUkn9dm8mLh7kPwqQspyapXFNzk3qDEBuL8O41GhglOpJSX1wKCV5XsFM0FrBtaCVPn6AxhrUvbtACM48AiNRM8BHxPf72qr3GD59g5_ceZ16W90qoTboboJ7g_xceFBKRhE2LOHNMbfFFg5AK_j8OVyuSiCSTc29cqxlXbsrvRHIqa4WZAwmc1lFOmtNZwxeJbLGipxX-4vIB9dGsC-8sugSZHKtyn-eWJfDCUnZwTMbBu7Gr6JqVHMk5fsMphLlopAmV3h1wgM5z15XpXEL0C9US3MCGLlUgorZ1h5CCI5HaBnCHKUdCYB4BmLXEhcvYp3kRiVZe-9yfydPq5yemQwK_zqzh66JXD2pj3zBf9TrI2RPFY4hE1rSGQvriD5OK5s0S02yXY_C-EWvQatWPIOEoTT0BKe5CqKLABIAzVBzQQtF11Ew5roskan1mJmU6F25nE3V9c-1w3_v2e72TMtGxn-ManoxOSSFE6x_i-MI2SSdKDtAihSzrbiawlbhRO__7docjdQoUlabZiLJ7sVBCJqRr5K_JWoZmjIcymrkXHNKOIufm_M35vg8S3TnNP-64Gpv1cbluzO8"
+    },
+    {
+      "title": "AXN SD",
+      "poster": "https://i.ibb.co/Nn2z4TP/AXN.png",
+      "background": "",
+      "thumbnail": "",
+      "cinemeta_id": "",
+      "url": "http://147.15.25.65:80/auth/TCySYlHRH_TmWfaaGgfS29yKvhyEU5sZubJQV9U8fHwPmd9xbzkxkSxZUfiHQTBrbzPtRD1MRzwgzgyQHUICYc5zXwkNTmeYaVqTzq-DC9Ei5e9yyq8t7SU-gpdjyDpGjrjKYmePcmjh1ZcAv8Zf2TkY_A3w6wqpYaDjTXRmISxw41gt-49TJryHz3WaH04FasHqKTgfpfWmdgKgC2v2N9Etmm1D9LJNdpBhfmAUOVhKy4lpoSaaoSDGE4oJAGOSGOCFivLZPO1uASziEKNcPypIF-55XcgKuxEACS0YBQxW-M7FMSaJh5jI4bE_JfOnoUbzcerjXoKq0Lq_3lmoAky8pypWFiB7AC6mqQ843zihsjp0XGwSkUGB7qMJxt3RMHJ9_8Ag5CRoFXXQ5ifSoYYK1VYenrdsxOoQeXv_e2issLCnwyqWcU26aFAxgzTKQR4trgJ9RNacoioTDctJwhj-e615J1KQ2EKrSDFQiQrosQX2UkmKhdogfPXNnOte_oTOKz5YaSg68gpG2m6cZSmOgUo7INfBr-qLCfxc3-xV4DRVlcQuaR2uiAGUSGYYrLdix8wvM15YU90mqmS1FIgrd8ajI1JJ3GGAhrxuteszIWFy6WbXoEsGPr1DnFPqB7zCIrPIOlJeN1WC027ACP3HPU5J-rcR1n3J5KVYYAqvc8t6RzWNc0uY3ohAOGtogQpMtCVmh7lWIO5iHhm3w-9Vsccgr_Bf-KvdF3tWP9E"
+    },
+    {
+      "title": "CANAL BRASIL SD",
+      "poster": "https://i.ibb.co/X5byZMv/Canal-Brasil-logo.png",
+      "background": "",
+      "thumbnail": "",
+      "cinemeta_id": "",
+      "url": "http://163.176.129.162:80/auth/TCySYlHRH_TmWfaaGgfS2zTyCvaeFxwoGuyfb4422Aed4JQavewzAvhMhG97y8v9jE-acGtkykOyW3fQZtC-oExM9F6AENQyUmeK7wLgAzOwaRoOtsx4PPoKtts3_dKt6hhqhKoxVn58XWSkMGRtzJV9sWRsRNtkDGn0acvG7sGwrooL_FuYqQNjn6aKg_3owdfX28baQz1RpYZ0q_HasGyvb_i7EazSpXU8Lr3omIjdQfDHyw8gQR0C__u6GPe6RSoo6_B45HECiE4zt-LKNpSDBjuiHkFjIhvHYcrIov0CVmK5eEqx75A8TMgfCe-H9Hhvj8Uljl1eA-Q1cDMpW_orRmv9_J7KQ8LdnVXM3VGPh_1e8JHzBBZIQR2invn_ewIz4ji2VArGEWGAiGAg50e_WcuPiwXrzfGeNUH01LqEYkS3wusSWxRVB2MadbM66IBKVSv_RrHr4P6l4EyUhAoKAlcmTQ2Mi-639kSXBRmk102xbKWN9Kkp7pj2nMOLvPnVAq0UOA3RQXtgKLHW4_eOypK3m-BPeLlaA1GaNNcl_jvo9Ojxs4BgJsErE1LV3U4ZQ20j8w73KGlI0CN_N3WOODIdkYOViYj1cDZqM2f5Y2Uw0kL1S21xMBbpqFzK1nByvnPMVVpFDSuqqc2JjhqMztNR0CgHbIsKzIVk5e920nkjMRMcd7eWc_DCzGK0I5cTqMcK78pExq0L4qiFsg"
+    },
+    {
+      "title": "CINEMAX FHD",
+      "poster": "https://i.ibb.co/RbK5gdr/CINEMAX.png",
+      "background": "",
+      "thumbnail": "",
+      "cinemeta_id": "",
+      "url": "http://163.176.129.162:80/auth/TCySYlHRH_TmWfaaGgfS2-I59t7EiXQgROzYj6gvOlMwwpwXyVKeO2Nv7jYWUPA5uRJlp8LMum63K1ezERzDi_sIUkxIDH7eEryar4uPmX67plZm6WFvTOnu0amhT8DpLTtDxY4wPMlsrrGdmB4ZsmwSDQ2KF6lkvhIehTsZpae0mT5WbiTMc7kucFJ_KF5nlYbx6FGXxMwux3rapN5o0E6pouLhIKAbmQSQimG9VjtsFzbO01-lNJ2ppACW955Kzv69PO3Jjp-n0TlUCUbeD1_1MkJm3cE8N4cUltewduhwBqG11bkHuqeaTLiFUw3mlF7thARx_ylaUkssMxcw8HIyDYebdk9YDcdIfHB6qosH_7KhgC7oByQT6sUaNZfQTGESgz0sZ9O6NuSFxnGhTrPHsbywga3D2LvQ9bzpC0ytMRUY_5yG5ReTUdxOrQPhWYUoQ0whF6zd2pWi8LAcTJSZ-NS02JZ_XFFCgdsH0yDAn6UETWY0I9WaKXtORg7kl7ko13WtslbshOoKHCi8HQyF6ZYotxUQdEHFAkU3WZy-L-C61qdLQryCPX_dEDx6Pk3E1CboB8Zo5M2f08m467Q83TEvHJ2H4a_jrQK6om_BBxnah_vfdpDnPxTStORGB9k18pmIgdu77cv4XImazvFS84eQSP4jbSeCii9NJyf7kJSndqVUumxgaGcPHJQ_x7W1L7cQl3XyHZNlDMZzCjVLq39wAFKTsTvKb58JPK8"
+    },
+    {
+      "title": "CINEMAX HD",
+      "poster": "https://i.ibb.co/RbK5gdr/CINEMAX.png",
+      "background": "",
+      "thumbnail": "",
+      "cinemeta_id": "",
+      "url": "http://163.176.129.162:80/auth/TCySYlHRH_TmWfaaGgfS2yQMVVSGlPkaAgkyY7p1cpjMeQ66sgRa3av3V1Cc8vOrU5b_WiQ4XoCfXUFuNehKTIfEvA9I-tz8_sunhmiWZMZUZdZon4Jp9mTF_uDPkY9nE55eRO_FjnGHSphe8wR4z5AiNA-gR36ngzIlauJU2qkZWvsf77Sgq3HIC-brL6IIwpK_fhN0CfXyeppJFcJEmyzFFSwZ_bxSNSFdIf0nqf0Xt6WwgYt0ZIU2IAfHBJ1_rjDU2TTSNXlLjKuMJAf4O4EzoRP3egN8RBbqD463eX1Zi6KkzXuBxyTmKilXo05VDYrOU8lMKGfHOxUQkUvd0yp03u_3DhlEnANX9EO5eLXw5frICp67FlrdGpPWPJGWGa3HPKGsu39AdY_StJMjWpKVksMoFsTNXeCdWR5PSYlMraCwQ80Z5ubJz0nG71sscY1UgeZbafbkeF5TsDC_gpgm2JZNj-pSgkBvOn4ybpErDxvz4-pdL-SeBOIajpTQAVb4mA1rqo881beLMwHLmAQzcbaBY8NBw1YpH1cy9JUnOYJFK86irLzr4dpWkkaFpV6yOB7ARewRMF1vpIzJmMom9AEzG0QS2Eiuk11-RNONIX1sSyzzkXzytTkEzy4cw78HKOF04XPIeP8YJvUCJSyu4T4Yot_Icu9ucMPTJ-PfR1CqcNGDbyVo6BimGAY5GCZDR8Jow_rIPSM7QccrzgUqdhL0moqhbVAcLny2BxY"
+    },
+    {
+      "title": "MEGAPIX FHD",
+      "poster": "https://i.ibb.co/Scscpxj/megapix.png",
+      "background": "",
+      "thumbnail": "",
+      "cinemeta_id": "",
+      "url": "http://163.176.129.162:80/auth/TCySYlHRH_TmWfaaGgfS203cCFvF3tM6AXtHa49_Rn5qRwRZTDps5P9J_7bHAFMXl3mcWWlo0nZHQ23Bu-gNAI70nYw43PJpWz2Y9KdvbmaP1dsD8z-mya7wGzKY5JZzXcsIq_-SewY4-TludF62lAb8DzN-C4G9uW3u701Jg0tsv-CdNwOihy7sQhqiyHv7fJWBi3ChtkfpR30WPyV4d9PsYGGE34Fu-C_LtmagjAla9TP4sVISH_Mmg9570f7k41KtjkfB03EC_2ErOUntpskDWWaaVp3rJJn9h9bdy6kZjUnXXABA4r81JYtt9x0h_LSQ_7rp5tE7GYxnZrq09__4Xfsgw2z0W66DoCwT2SvH4UcF6QFjwOLHYaJdpKPJdaeCAJvIQAUdod-luUcJlB_xxFtSZW9PduCusuAK0pc4kR7nU9InjrwRJugGplyT09b2SD5OJGd0We1eYJr4yIR70EhJ3oSr6SJSAeWamM67oIRQ2ZmZoUk9Yw0D27AuCyMhvoE217L9tnZgB_rjbTcQxeT6b1t59-L_U1S5Slradt-_uG9uyCvAAoq4DpPyxAfAQ4x2g1FOldv1yPDc-ROy6vyxgjnoB6EvNntn_cQYLthvZYq9clwfbqtdt3ZrocgYSFOU9HCREZLCjXq-t4eF0xDj0CF01xcrmcXnJdrGeG5OPsDAzrYLRgWrhqGyvw9J9rUhVwWsb9AVD3mWMfihUg8vwDb0mNgyuh6nHEc"
+    },
+    {
+      "title": "MEGAPIX HD",
+      "poster": "https://i.ibb.co/Scscpxj/megapix.png",
+      "background": "",
+      "thumbnail": "",
+      "cinemeta_id": "",
+      "url": "http://163.176.129.162:80/auth/TCySYlHRH_TmWfaaGgfS23uMHusZz0az3HvV3dd1Qq-rG0Vm0z4MoJoO7OaSBqaUqKZXhqaSUDH9vJBPKTAPjB0DlzsuP5sPc9eBhQwjd1gYTd9lP7_ECNYZduxcqdnvRfI4sqH43UqtlaAjZyzJNz4uWScw2VSbaAhdDr6nS8NgKI18nOk3UIOqYEBZbJLzKArlN1zyPEPJ0LulEFx9Eon1X_O4HFioRdT_UIa6QEQnwC_CbzYvQtmZIOr8r4JuzlR_Z8rMq0B1spJX5OJwBjYZAZtkj686pjhZSy6G3c6uqSknqS__Kal0LbdtJTFq8ZOqncEl5J79bfEwGQSXKxRpaM3bEsdH0kUJRhjoPoF3x_ifPnnukwtmOMZEhmTScogad4mwnvpYXL-kdVrOSk2jewlvloBHqgm_1_VHHNq_CHbqGSjYAFCs-lS3rmObbF3_mQUVIXbkTY2iNo4V7smlZV7uOK_iOJR4JbiGN4fflVweHAZgPOnegahn1HJrsp0F3H8q5k6TnlZSSPpsIhTTDuH_T1ewnW2OJHLEvkK6rtyn0OqNxnIcfDq89kFNrHshWbu8YgEHiHBb8BvTlccGQ0WtaJfeOmZFM_7ak1SmCKcHPx2mQu9JVdDJ7LDlng7WLyJME-6VLxp8vrkT0Waq3mpPm4nQOIkwOfAzrN9v6ZVZhT7ZozaqIPBWId26HV1wULjCp3Dx7fycsSdcge7wNeFoQ7S_awo_XJEEvbY"
+    },
+    {
+      "title": "MEGAPIX SD",
+      "poster": "https://i.ibb.co/Scscpxj/megapix.png",
+      "background": "",
+      "thumbnail": "",
+      "cinemeta_id": "",
+      "url": "http://163.176.129.162:80/auth/TCySYlHRH_TmWfaaGgfS22V81937iy0okCYHNCtQc5OBH44t8vdyauIbIcnG8TmcO5JGuHL_kCrTagMqbgUCd-_xIQ1asYWlihcgwvLzctrZDrkJW1aospWxu9H26Ku0F4ehfQP0GQr2rvZVgK7hatsiv59JqTOoWSOqGyslYFSZLzI-J2s6piQ1DU4wxZi4eweGuoHFTJ-tF_zVOo5R6P4bSe2DhlpktAkkdLO9h0ZrR2L213_0DlvrFD7KVnnuosPp12U7vja8MrfVcfMDkYMjEVLvo_VQXKsGmVl2iZ_g-DCcQGVeCkgdOLhJ2o1MuY6Z1XQ_LEnWsDd05kkBEJVwaPLOrYDjmyuLI3rCXnTPzpYDsxW0TDc0I5YSylRKoZvYcdw824ynKtsphB8kCSwXLf3NbUtyO8vbRzf2uluaMZlRT0NcFdz4-1f76qJpxTrhUa87VRgIJMS4jjX4-L41I1Dyr-yBMWmpRLm-IwJtAYdUL2dcRt0XX86cx7qFig0RlpaePnXwp1Wjzu237qSOkVKUGt2ilTVqazw_wggkBCQiBWNFOLaKHSzVMGHB2NSbtpq6Q_DHhtWXUNRHc7_F5vqC1IlTE-CLXOjs3Ya_3UsxQe8vXbzH5ydvYVHHiDDn0tPfGfLvP-aDJyPeduQP8lnGwc4t8Z8y7WEL99_ycV_bGcQhYOxLy8SBIjVu78YI9XO-r38p9aZaEJ61y1XTG1SU8vGJ1rqst85ilyA"
+    },
+    {
+      "title": "SONY CHANNEL HD",
+      "poster": "http://slickmyeggs.lat:80/images/dsAt8cMDBjbP3mVNdeYR4Ujxryz5V33_5Qry_4FSfLi0fKpf5EsOym_PzeY1L-Lf.png",
+      "background": "",
+      "thumbnail": "",
+      "cinemeta_id": "",
+      "url": "http://163.176.129.162:80/auth/TCySYlHRH_TmWfaaGgfS29UgGRWc5k3DgMGtO13sqt0uzULooUexg-BZ6PEwQAMxZpZ12kfcc05UGNXhBCcPnbEZ7tZTWr9j5FtNOux7lZbrJLuEIA6Vxqy9HXr4ro8XL7T-wQ1kuqjqPkHBBY59-BwW8-qkViHHYAvJxXKukfSib8Cb3j3kt7zRlOqrJPZpFQ5Q12TZH9cTg3r37gN0tAkmaSn2wcamS9VenExstfqX4Yg8xvz0lOOklhU8p_KF3UazkbwodajhUDhhedXpaGF_OS_eiAaG1gS5yZqMUmByRqnrwLpmBQ14sboV5pE89EnQxNofv-HS1vDqf5nkd6x6u5EIInwqUeZC0jnGdfmi7vcVmBvRe6x7TimG0kMxOepK67Jf5-GZG2ZTgAJRRR7JEPvH3_wjmkxCCT7A0YOps-sceQ6go6SqWsCzZTBNLXOo-Hc5E_jXyvgUQKUFoGXuHgDlf_CnkiTHp5eb1-_ERROYiPha0wCpIdhutz7Jz421hZYP95K3ct51Yp8cO1O23iK0ScKHLB-k_1HJgDLDW6W7sb_y6VTzJ2j199gHyRgTiAs5EHqEpQcgk4uG6S1cDSLKDIzT3WelcgknjzS_Ev0zERKm7htSImpUht4UfTf2MjZpJIqDQe8kQxpwVe8sHssia-nXIOa_ZcElzeblq30OB1aptqYog_5K1e9rw0o4MOW_su87LH_GrB16pCmZkYndPq52GCqBGiqE9_Y"
+    },
+    {
+      "title": "SONY MOVIES FHD",
+      "poster": "http://slickmyeggs.lat:80/images/dsAt8cMDBjbP3mVNdeYR4acPCGKV5XRRS6FKYqc7-tLLBMB7037ZJglvhceq1J0F.png",
+      "background": "",
+      "thumbnail": "",
+      "cinemeta_id": "",
+      "url": "http://163.176.129.162:80/auth/TCySYlHRH_TmWfaaGgfS22A1vV_YgjFzCHZqYXHVsBgENTQFu00JMI46Maw0w1RE0ynS9VHqYiVaEu6quNFt5iNIb-yPnSp2a11RR9MvOCdcVTXV9LYO9rNUA5c02uyCuXyP-kDZ8tQrFMunWmoyrLRXuQymEp6YbPUpFE28oaKSsr9iuclAaGTswzrbAAMlAq4EJoLyE72Nv5vgVqlhH5Hn4TIyzdGbQMTuzi6VaxnHfsEfTFyNQPPIfeYls0lu7ad_8H7Z9lRL0XNQDvm-4YgT9sxTCmzsn2symHz_f8EwWlK1iR7iuTAskihbFu6F5bOaLgmIn3L_YzOWM0uMkZOaJ9Yvqi7lemG4MGSdCp_ksqev_70mCIPe_fRHrgCv9OwnbPYduVzfjCWhTQausRAyvKg2L42hV33um1hAK7PTmi-m4LWLGb8d9lyyPgsqt9tGy8XiKLxQcwQtIS6PscWeqE8LVhmM-sNfYjq9_OuhzO9plw0Tq5t2AyyUv2llHToolg3aAGOD1_WsNUA7XAmy_w7TMWrNjSE4AYThiN19Do9OyxWHU7l5nJe1fNzUdJW7oZjoIsX9azIQbtV3eVJdgStI3VQeEz67QDHmGZ2yje33AkXOwqGElUxycRp82zHwbmIQnPib0gkBwCzhoSFBgICaWEjCVYJFPe6RJBV9WYSU44zE9-f6ibg6JxDx2qHGLv3L6BU8d86nDeb5dQX7MffDugZM7iFsX-1f42I"
+    },
+    {
+      "title": "SPACE SD",
+      "poster": "https://i.ibb.co/WtrYK4G/space.png",
+      "background": "",
+      "thumbnail": "",
+      "cinemeta_id": "",
+      "url": "http://163.176.129.162:80/auth/TCySYlHRH_TmWfaaGgfS2yDYVfBh7yOk-ge3kCQUw-XL6zZlQL7w_hnseYeqC9x5IesvsC5Ri9EF7awGrVgrFyG10mdFK3XwZa5zBQ3aqE9ca3z47zkhD61siSV37Ccy4rhqh14oMKyMAcn8nhRQqTN0brCHGyiDMCqzI1B2ePLUJCcgxb5V2_HLC7qLRhMh8pZVVRt4wlmSvIKV9XovUGigDt5Fny3Yq-biEPcjnqJ6JnysJOKxJogFI9E_t-lx9DP93EvAh1ZIiEli24ptvFlcktKjLQoD-geYXxylZkvYLD464gecexloWj1IPKNPv5-WA89cIruR-1C1cW4y_Q1abwhBBHyf-rdrYreOXrJfKAoIodeeI7ucbm61bMgEnOG09b0QsZm13_fXA-GVoK57a9otCKlZAGyc6ZodxrvZNI0o0Q9nbT4hxrypC25NSA811Hfb2yUc2n0S_Zrb4O3AjE2XxGAxleXQzuMkYWZ23wIa4jdMKL9xAG0349oP5kOCdvmTsvZ3tqueXYizpfUBlOZBzWWlBmmJKSlnNf4IUFPqgbvEMN-a-BbvQYU17EfJrmTDYrkyoF5bLb47NIv6dVxxsc2tHw1cZrPKh6asffM3yE3j-U5ySpSyYy0ly8L8gmnrZnH_O4MRK50qHwZm1gUk-9Ge45CxjhK75SQyfKh1_oysGs73Jep9ytGCdqZKxKbwfWUPRlkGgRmQzu5Rg3tItRbzolLqLilzxpM"
+    },
+    {
+      "title": "STUDIO UNIVERSAL HD",
+      "poster": "https://i.ibb.co/2t3Sd8H/studiouniversal.png",
+      "background": "",
+      "thumbnail": "",
+      "cinemeta_id": "",
+      "url": "http://163.176.129.162:80/auth/TCySYlHRH_TmWfaaGgfS21joGtrICEC-opkDHmOKkkPAhodqu9GbVdkG9DTZ03na2k0-rT57tq8UPX2fVLu3Ba1tv0ykK0e3RfF0ICQsMfg5owa6Kp5uAfRXXlWr_BPssEKk3FCMgftlTY1sVojj2R4BHf2zcylRk0sBTdkiioyDOGHO7hhA_oI_-V8f6Dh0sctGH0bo5lQb2c8ifxHZQxFBWzLNI_l4fdxlZPlx7JkBwtYgFVpCkezQY_JfW936u438fu-XAkiXEvFZ-8xltlPZxmZlb8rlMrUF-_BhnUe4_9Ah_7SwWDkF0YeEi67sBghqfWsfqtfoBbyicfdbAOsdAQTwUw8i_aQzTTFTi-hg7wJIWRgBnrElnmXmSXH-qbOfDUtB_NgZXU7TRF1UqzhCFo2ZQPoV5eKHH2bHoeS98dlCaUSglUAD9WR0xKWIhGIo0aqF029ooSykP69Hv25WCC_qmisaEGSdJxc2FRVTljTlThqHiWCsyOcfuVAVZ1-bglvX2laII9PjCSucDG45UpBHT4aPPSPlymVMqXxha59Nbb0R3Kmf8cUlAtsSPGYbK4Te2L9lJrmnFsTTboMG-T9xWKkiYQYPfzFyqTFrvM3NMcYbyjH4By_DNNgHY0Ksjj9eElYDkPiV-1CXfAGBcsE0PfPtPDGkus2UBWGsmDmf0Pe84PYk39t5gHsZBMqYX7MlGacy5VDw57qumvMRBcvX4ycVGSgMhHbXP78"
+    },
+    {
+      "title": "STUDIO UNIVERSAL SD",
+      "poster": "https://i.ibb.co/2t3Sd8H/studiouniversal.png",
+      "background": "",
+      "thumbnail": "",
+      "cinemeta_id": "",
+      "url": "http://163.176.129.162:80/auth/TCySYlHRH_TmWfaaGgfS29GbXwqw-gJVl6EsWY_lYcxN6qMtFlb3hZwkukGMNaYQajZTQ6Z13vCfvayXvRxX1SNyUqv6ybAocO0f2KZuntdznklrU5v9u1sSkRri8vsX8m9YA4wn3MQ0YQhZRaRWQDaH6xNZ3JI7h9NYEC_2zKQXxZ1C_jCt1ASpYsepZfdWAWpD7ZU_u6JNhl54Hd8DGl5298X4dMbvAjSY7HXS5mTJjzB2EPdSI1Cqsyl6QNAqbPYQmC9r15Ba9lvDK5M7oV2xJgnjUk7ijYnYT-LccMYqZpVDdGWUmfUD61NtZS4NNa_WgA2T0JYdZaMw-maF8C24bZ7B59C5PyNJk6UCQ7887eGGyW__v5_6CiVXdtG3tQlReV33T3I-0zLzVeyeolPt3TmcwjURkO_Nx3brszuWe5uPoMDFZAapH7CQq1xkViXRcrQ2Xw6oAoWT6vhIggtoVFymccU96V5S3dTAvJBcOk_O5Pzwylv6f2xVnOCbRhUA4Xfk7EuK6_MjAs5uneXlPrqKRV_q40iHVZJsVuedcvTwLKGUc76A46VwPSrQvq0CaChAbmtk7fVlBAdkZedZ8qrKc6n2XwZUxiESoeRuvZURo2I17sEluzfrXd7-Kcl3BDvO-1IM1m2jP7oUpZNxjWgITc-AzB2h1Ln6BbkpzztMrZQD4fz_jy-MetdaHB9TWOoJlB4quRemaaCtaQ"
+    },
+    {
+      "title": "TCM FHD",
+      "poster": "https://i.ibb.co/D5JFc10/tcm.png",
+      "background": "",
+      "thumbnail": "",
+      "cinemeta_id": "",
+      "url": "http://163.176.129.162:80/auth/TCySYlHRH_TmWfaaGgfS2_VqkIUL3R46YjXLkVC3Qb20n_XVnPBvjkbRuX7orAen4YqYl52cfhdqQPzyIme6Ul0UyFVbrMpYWx991PgC76uSylD2wvfPmqIC-XAo2jjLOjPO0-Wi6_MUHGc6ZNXmUzVvg2FyhMnBKDP6-nf1z9ZbTUl3GJNuHqKjQRpmxKFR01s6z_I-MM8zoLHipX6CnAeAqn8GIf6kL5gzGz-sDL-1-MWYI_ps5b5m7N85pYntSexilcKrmYY6xhEkV9uQhrQaYbPN6YmURTR8WYpnM2oOCg7biNRuaHuUBEicHwKxerJn1Ptz7n7x5d3OE61_IwrLrsXJXNKZ7r8LW4wcpsXpt4-KCSKJnqCyFPi8SI-E4f2GsLcHXlQ3Hm4dfrV7pNLoR5mfgqN_gSq3FFs_Ue1XZMNIuKrdafpsbGIrTS56qwGHboODfqUr2a0fCf-nACPtMedJVkXd5lakvFJT5lgtxfUMxWo1QecDlJWlsIt8-hgzU584djxDckcsIfwE_FSJlAOx7BylI_EcTmzDZ3TknqAJXSmm-krxVuTa1NygrsE7Z1Gcah5Yt-Wp2a-X_I9bTTINLMvLwj1xNZZ7_w_iL7-RKDouxd2-ezq3tGejNMDEsgsmpQjXDnySN8PYLzh_icNugKau5LqE-ydnvQS7Qkt3wxzoN0ZieSqzee_B0dZYoHXpmx2VFKCqMfDDig"
+    },
+    {
+      "title": "TCM HD",
+      "poster": "http://slickmyeggs.lat:80/images/dsAt8cMDBjbP3mVNdeYR4Tmlg8VTVJyuuMwYZkc0KrT8eN7lImCZhKDZmbmFkeTm.png",
+      "background": "",
+      "thumbnail": "",
+      "cinemeta_id": "",
+      "url": "http://163.176.129.162:80/auth/TCySYlHRH_TmWfaaGgfS2_8_rPPl3Ivp7nKrzDzZzgFE2F3z3WF17DMSkwOY-e268Em8sJ4GsJUAy1vcvHk3TJK5_uN32u-0bExSul5b2pNKad0e_Ub3BeTo-4bk-bWgHhm5H0anouey11IQUyvizagd7i2X-Ok-qi1oHKsFZzfH13vANm23Cj2bYOtLxT7csnImf5tCFBDwmXHaiN0lQRQp6zeRV0YpvNvoNxa6LTakkggfUsTTjxr-H0YUVPy8UAXMNSCb_JdVexbHpJ5Ccdm7Lxtfezszsesla1PqGkz5soHv0LYyORkeYaLa49GLdPxcdcWJulaDuCQR3XlCS0sWwprg_XmBajh4ME4N-48dKDDnYtUhXcN-TYFaYJnFMxS8ljgPm7lqrSr24QWr4oC1_dUvtgcSlECt2PoWGXgS28mwLo0o67lr-lTExe7HJSqqpcHdEbUL3hVOWuBA_7a1vx8C1SKwR4TCVKZgTCyeGnoc8d0Me_2QzLE4tpngW7XUJbz3o3AO53qp5dT9xI2UgOWA5mXbEMTBkIEGba6gLgAYaFBQzPTaGZgdMe7EmfRQGIT1qkFK0uiCk7zQBQbg4Ggzr_jBhI1KC4Hy_BgyOgD-vMnjFgYCR3FBrveGhyjbGp0sx7_5EmNh_gtc_Dp2evlkEu9I5WO2R0CHJfF1t6AoFkQ3ZMlL7MvQuu9qIJk35aIHsQYxI7n8kLnFhw"
+    },
+    {
+      "title": "TNT FHD",
+      "poster": "https://i.ibb.co/jGzZhsy/tnt.png",
+      "background": "",
+      "thumbnail": "",
+      "cinemeta_id": "",
+      "url": "http://163.176.129.162:80/auth/TCySYlHRH_TmWfaaGgfS2-tsshPFb7YK8RqjjFM4U5M4QGqxLtAHOnihd5vDyBsTC4kytyetUAv2hhymzm4jji36YOV2HFfUozZ6VEQQbHD9_xuOrw6aT-PjOiRIo1wqVgO8_nke97Ik8koYmXsF7O1y3G_xCnEjWOsraHqmaNrQAhaLv_lx_AKONyRbfk5v2b3MLqAh0j6icNU1aHUCCNNZIIcYFIENVVgwfckU1FwcFE9TgD-u0ouewKEjkybJPfJQLgedvML1M_p3VYk5DuRIEGCVvDZjarpts_O9nWePD5rB2An8EUh5yL56BYi0UH4TH8RRm9SCTZ5SHubztatvTethdP312fQRnjlhxWcPMIJLYl_JeykZmq1eM1vIsXTkohFZvCdrbMC9ykcEPrzlO3ANTm-YkAORQE5zoU3BJEMM_0DJdX7Scbyw7ATLWDNWJHEkiQ5D8t6xkYH9pTA8IFEwaiIZ1Xlhyj4by7GDOxbWluGYFpdAcCdmUCgT25p-JKabh3GgdssGUYiymtQxKvnWhgZ-b7zYUQYBkiLIwZ1XG-C88JttGMqnRML1ldXHx8ICQyWjFDMWTX6yaXGIbU-5bPd4dgq25sNhsHxYi3njNa-0gZfnDMh8FUNXvpSxcG1y27tq7tTnABnsnYEZViIAYHFhDYEgm6cA_FneKA11WIqoRDkznefnf88dJpXE6UI7RxeuKvjEUlqfqe1L5gBkHdVDry_F-ZW4i1o"
+    },
+    {
+      "title": "TNT HD",
+      "poster": "https://i.ibb.co/jGzZhsy/tnt.png",
+      "background": "",
+      "thumbnail": "",
+      "cinemeta_id": "",
+      "url": "http://163.176.129.162:80/auth/TCySYlHRH_TmWfaaGgfS21Gj3ApZmkm_L4V5hcAFzpoo3xbZNT7CZ12YQj0JaSuKSXXY3TjtHfr3f7CBA0i0PWnXK_duOtwnY9PCZdO5NEtdWM9djvvDg88naxdA13YP9XRgZvT2OOicqaZ3Seqp6iKnJzAPt9OsS7PxViAMmMiHOUZxg0y4p2lwSmE8rYFeQVYFjqHMVGGLasB4rnst9tsJPQmMaHyZ_g0lfSw_SOgYFOCNMIV3RYLHt5J2dgHW3nGE7sospLLA2TWpmqbfI31nroO6ARXY_Ar52bSXzWtLcjMRxd95jQ0d3RIKuxwCiHKp_vTXoq8gPYDGdhVsxxgNep1P6iGxVSpFaqb-Y7-ek28_96MvfMPjFAmrpiGK3tRCrcMcoP0mUVk-XoqOKvHwANmSac9f1M0Wc-zLdJrZYPMlgkhcG-7QpNUfkXJYRwrf0G6-Dbh_gWjMisuJFTTnns9IaMK6mvrKcIl0d_O5xsepJcbe3QkNg9X1UQI0MPZ5KrxzIqonZVJ9eYkTzQlxQw5J8aObi_-BJSdfoL6wkNNvSBr7HQOt2gzD2FMFWG7dnR5KVq_X4NTDbXkRbC4xqjmiOenMjRgqBfTl-IH3VMsSUvhZMxwVEDfTozSlwHfFUJIucp1jAfu5ZafGFTJEmGKvw-XCmPDu1dgCA2BqWJEcEfHNbZspc1BhaL5lRK8F4ECSU3UAlhtAYti9nKaVgfyl_dak-4ZgxdeNQQ0"
+    },
+    {
+      "title": "TNT NOVELAS FHD",
+      "poster": "https://i.ibb.co/ZXtwYSm/tntnovelas.png",
+      "background": "",
+      "thumbnail": "",
+      "cinemeta_id": "",
+      "url": "http://163.176.129.162:80/auth/TCySYlHRH_TmWfaaGgfS289eQmUn_Q6mX_n9ptYYUmQSImnO9P8Knp2z7n48lk7Fj7EbNOmETRmeVmsAt-PJdTg0lf48sUm9s379HkYJuKDqoXGfwwPVIDbFIbpin0J1BPrKguJSHApRQ-f_GuAryznA9Oy1mP8oXg1fD1Sk07imvrfU-920OgeRsRQxbG6OepUxp0UsIGDNRrz785eQUZpS9IGrGpHyXrvDv-WxIwvmtNHyJv1Gwnigwdh8j7oNzRuKcWTzxDYwGF8CNPQBrQY84xICJj--4T3zk_z5-vDFhWBuZyZWmz6-S6ZXH7kDzCrxVCfm5UcKNo9L-n3vcpw25jm3TuFDuzpjZvhwDGvyjS_ESKvvV9V7hbUbPxOHqr5XaOIZ20OvXGHQIexEpDO_P-VkCAWl_VNjM8XCsfFBi_VeBKKx2mfE-C-nuR3Tz-7r_E25PGSEwtTE7Ekc14vM5UNL79R1RW0GECBiaN8mbZm7653oKHhfQG1BWb-xPKzrSp-noL6w8eSu2LmLcCSemQBnMs7Bj34uGd7ebdJWPNHxGgGN6DeS-SNUi0CIysJU2yXzSvNFQvB7sFG5px7WRYniY9WVJOPNauELp9ww_A_fDA4qsZxglkkcMsHlphpaCj6wmZojJycTsnG2a98ACTapkgVOHqCf8GkQf9S7iHs8ZZazPOMGrKZCDPZKyne8K48eUyduV-plo_oAI43sx73zoC4KqGJGxTvtiIg"
+    },
+    {
+      "title": "TNT NOVELAS SD",
+      "poster": "https://i.ibb.co/ZXtwYSm/tntnovelas.png",
+      "background": "",
+      "thumbnail": "",
+      "cinemeta_id": "",
+      "url": "http://163.176.129.162:80/auth/TCySYlHRH_TmWfaaGgfS2-vaIT1A_9Fo9wyEpVjZSx1ct4TotkRP6G3MWVR2i9tprFR8SSvK4FoSBQN9aSojVRCyTEt6dnR74nKhGUOIQ1FgkEkKi_Yy0rGG-t-QRQA-i4-XBbcJNZxdoTa3yaZg3tmwL1ABCMdtbRgHi1zVf9v3jH3xYkMlRb0Hn7P7CKXnqhigp1Z8qIZ2TwDLkJ04yvO908FF9MBvGsQrgYjyLB2CerPukvSzDfA3UguevWclKgYKyEVsCNRPumt_nKiFGxRMLh0yMzvqcgYL1hY-geaAynSCximUT_JP-vK1oDdkdKdIiTGKSei9BExuWQ2vuqopqPYmE3kM6yJxlRAkzR79bCL9EYsI7H8RvJ_xStywa5O92Fxlycn5LsL2wkc1mcnSZoacJyK_s4lS8g0yfF3iD0S7_fg4gYzn71WfjEtNQILaSUzT9yyzupvOoqEyOLjJ0TihZA_-dLnfZGTDDeY5iZ54chQZsGgLsrDDEcmrMW0oROC6OS4jdrlQFifuFqLj22MqLM2AApWWIpWnkyh6wXwO9YOtvQ3rRNnagr7W2SNIoauggmrlXcQQZvt4ISOc2tX6EuHxi9fVreqh5gGdwEbjze9GjLu_lEbMfKk_ZXrg8JjLg090wKVwaS-yJLwsk5WNhGAro12tNlkxR37tIHl4Et1NcEL6HUW1faTXbh2aXteJexxN3Z-gEeGL7w"
+    },
+    {
+      "title": "TNT SD",
+      "poster": "https://i.ibb.co/jGzZhsy/tnt.png",
+      "background": "",
+      "thumbnail": "",
+      "cinemeta_id": "",
+      "url": "http://163.176.129.162:80/auth/TCySYlHRH_TmWfaaGgfS20RH_16q-qA2Odlk5u-8lPVCZI4zNtdEM6RwSdm1x1cSbGBQ-YWHJKJwoke0sZUqOvuE2NwRscHZvoEBM94RxLcqnrWVvPDNGdnXKntlwPPTe_5gYxSBhaLtZYErf7tcWUnMCgV6QEICs_vowUvIfEQbVX1DYgt8pAlqkf0w1YEglnieN2UNxaeE5cDkPxSWJG5wMhM491mcviIEo99k3z6xWl1SMxkJ6TDYvgeBW4Hw0GO1zRooWBOWs7oTm4KZI-vnQYShpIAPdybOcncsva7pj1VhAd3IVqsDkDnfiN5rN48mCKem4bRm8ShE25cg37Wbzd0Q64Q7ogkl5rmaCC6OQQS-gmLwiqw-nsT0zqu7q8BOhAw_1kIMJ1TdnQQSCq1SKJZov4IYlvvRHZUokZ8vp-KjC4Ceux-IykxdRomSS_pklynscHir9x2ZfVSMaSUFAqMwJ4-ujTSLM5hEShVEYF-X1U_JRzAtfkUE0E8oiWKUkNNreAI5EIcRFitu2vBpWTboPr_F5GLqm4jQ8wuIh4jJhDXsrwiANVvSXJfWqge0rFr2_GD0UXQKHJatlsFVvtWy44XlKIimAdjoXK--5Fds0cYvXvzRe8JNxPFVbtIqdA_p38lDkECbXjLiJe1NCxYYafxa-9Ex67utnKKY4qFqByUg9vRFklphBoGS69uO6h3jgN89IZ2Ssox-rw"
+    },
+    {
+      "title": "TNT SERIES HD",
+      "poster": "http://slickmyeggs.lat:80/images/dsAt8cMDBjbP3mVNdeYR4Y4cb7Q-V1HbKUH016xo5KnztWVwr1KjbwffTAhRcWdk.png",
+      "background": "",
+      "thumbnail": "",
+      "cinemeta_id": "",
+      "url": "http://163.176.129.162:80/auth/TCySYlHRH_TmWfaaGgfS2z4ruex2IKCWLbYxwCpb8PZpNaFjnbZI-94EfyjM-28f58yYxsb4g1nA1hmWFKdI-p4RLe_siJx0ZA3XWYFpntbOuflFgT2tMca03bI9ijB9W11P_q6eN814FJmSyLLPFCZZQY39iMWEN36OP-wdTkpa-3GTYouSu0lDnUT9Y9qJWL2hfkvvYdvwA_rBkZQKZ7JOKXbAiojkk3BxEAwNipkf6Ub6ve_tDvCQkuJjTxYUJrC5ZucDc-1qdCOkHF26T5zAc1m3FR22VEGUk-oQKVlDJ2MsUN2zoeeVc3oVYRjmO50rhUYM7F5Iwc-0Hatcp-r3C7nNrQLzFwDjCQ6mThZTYgs0M3i65cqY9o41k_REyxKGAZfQfDnDPQOuZvYx-TPmT3_fYYmZP7epFPY6CI6P_ir6_M37wCQGb7CIkhhtLIlvYuPGjYdayKmqfloxKv6yUtT79g05FXaaWl1Afk281qRtmZ7Z1YpATzIrSVoW7Wmw5LNYaZIVMkkFPPEgWrUwIPAK7yIX7GbKBq9EiNQr0WV_OqGtDryT-85HuApYkpY3mxAnr9hx-eU8z8-zzIOZvykot4xtr59254YdBe51j1FanBwwzMKlilY4ln9D5BQjNg3dexhBA_RMLdbCRcM0I6xb1wrWA-6PjFFSc782aRD2jC7B6z7BwgZquriHxFY1rePD51JmTFUYz39Jag"
+    },
+    {
+      "title": "TNT SERIES SD",
+      "poster": "https://i.ibb.co/dJpppPg/tntseries.png",
+      "background": "",
+      "thumbnail": "",
+      "cinemeta_id": "",
+      "url": "http://163.176.129.162:80/auth/TCySYlHRH_TmWfaaGgfS2zt_3KmrXqr9FAu6O1gu_mKJR5ylcHWkOCYdlQSZMJ5MC2dAs6sQKo2oS2vKpBRFa5-SckAh7cIfFGn5hCo4tkORP-TxEFuaoje7jBcUGes8yO_kymoqrCtzAXZfeoTSmFkGAjot0In2Ns7KuR1P43m0Pgs17_ICM-D7sKV2oFgacjBL5XBBx1QWoZUurD1CPixwu3nfhgBdA7mMbLDuaVRW5UhGQOKCNQpNgDEbdIMW-yEE5Zsx5q-Cs3siBA16BmM1-PUScaJTU0E17-sQi_TF72BnfD_z40gIDp3z0ehW6sGeubGZRJG891A8O0CiqxUOj5lLft4y5TA1QNJEFy9fjVZWv19WUVLJnSHfQBxh1CZji78OEC4sNMJ0p6c27FlByhM-0qcS51zyj_ywAPokBXE3Q_ICacu_5Xw34JOtOIrgxilr-4vMtJrpR31Ork163_omkLGl1lCFrZBTs5v0oGP-Tq_dpTQrkd2ekbX0TwcBumdBS827PMlgyTLy7Q8iLokBE5p1OHNUTG4pYmR_mVIs59P2xKmelQrX3ZmHEIG1zj3xoMO4LWZYdGzdgdZ5MrxlWwV0TuRlttzm34ve02_hbrRvIcbsbVmoStPKxHNdme7VAIVHlEKE7WSTb0v9mKJcNojixRwKrWEQLMZeQu28fvefkCadvjNPE1Rm6kshDKB8pzpag68y0hl4n3LpOTCEZ9ScFGa9ZaBM6c8"
+    },
+    {
+      "title": "UNIVERSAL PREMIERE",
+      "poster": "http://slickmyeggs.lat:80/images/dsAt8cMDBjbP3mVNdeYR4WhR401BSjFcsKIOnK-9YhqlxmRRyVmMBJ-FcGDEeXxp.png",
+      "background": "",
+      "thumbnail": "",
+      "cinemeta_id": "",
+      "url": "http://163.176.129.162:80/auth/TCySYlHRH_TmWfaaGgfS27m_KiNIrPBfhevSsr8xs54lQCjx9vp6ZGEfxKYZL7_KSNvxpnFfpZc6l5GU1MzQo1Mbhxu3PUEB9fM2Ozq9ZV2Nd6J_--U0XHZ-LwKqUVgdup3TcTiNbau_anamefL7361iUUEkD1THsgamRyAOWx4VQs6DxJ4ocFN3MeSZn5Zr172406Qucyv0TQnu9AUaXbyqErsUpt8F89YHOhILKafXXb9ejV3o4_C67-DwY-AqTmnobwbOrY6LjkwES7sauIFWl-lUuFZaFJq1I--p_vCNNOg6IqF4WKhAczqU4EYeoRFzUe5wXw_Mg55JD6Aaj_K0cMJ5o9T3Jgj629hXwr2MNP2tRUB3UfLiQBrMw-xzpscGOyH79feh8LkAc2XJe_tTjsNy_lL39KuohUb7vnBmBG9fP3RLxJ5thYWBg4UnlucNoxvFl5ohfSIHLildgi-TjuS9gv8CozPrhIt2WXvfye3z6VGnx7BPxGXby5W43De8Ybh35doiPuSjUCRx5cSKGHWB3OBNnh8vqyEh-nEEgR0A6mNpnAfj2E3ZicpvJMTv9nlpwavfoKVlGeIwEVK6BK8K27fIXQQbcW9xZIoT4F2DMrZQkG2JFFArW21aVf-QUh4P3GjACSkd3GkayTiiyuMq2VcHybC39vkw0HnNmWM2C0iSS2fqhId4mHJHWY5m0FEdOjVcqqCYGL1rjg"
+    },
+    {
+      "title": "UNIVERSAL REALITY • FHD",
+      "poster": "http://slickmyeggs.lat:80/images/dsAt8cMDBjbP3mVNdeYR4bMDUi1Mytn0rKwqLq2B9S5VkWWaTgT0e0Qjx5NT7xW5.png",
+      "background": "",
+      "thumbnail": "",
+      "cinemeta_id": "",
+      "url": "http://163.176.129.162:80/auth/TCySYlHRH_TmWfaaGgfS256iSqBwNgOZR-RIAKhnJOe6AcwkjBKYAUwaA9cxgl3db40jjbXW3cGuyGRIbzVF3s55iL8R1wQuxwF3ck6G8ZY-h03ANvX9UUXrqZszaq7zcsPyf8ZJX0ifh5MzBxngD01-6HhbGexfar4qvVFyrbFZXko8YFovxrGyGLwV73qa0SqRLST-JnYfnag332oPRqeSgXP7aGa4h_eh1Rdp_kGFmw6T99o8Xya8cF_vczeZTB_T5KttbZn4twDqFPAt8PWA6UxtcxjaUe0PMMcEsF-2QIkTB7SGPgrd2UwTs11_J8pSOK23p2Ts4YMEbGKPjBIJ8UqBheMO_J3ZORoAMbnfY-nkTAprf5CKu5n2Kj4enUL3KqmGrS2iyvDkQp-PaNxiExEV6E9NfwGqEw26wp55hDpj8lmjFRycUK3xY1Io-Jnu-PFFKk5dcv6FNNf2C-OsK3RUK4RbdL2LAWAJS_dYO0CYYwbUugMCnI6zlkjaIkOIYcbe881TtAt5Zs3lE5e0EyDs02k_T8TXh2g_6_yq2ZYHKt3DQd6reBpU_4NbNQoKRLbm2Ma-I1AH7diom5XevGU-z7Fg0AK5Pk5jWnN50sFpLIaOiilrMyfU3j7Q6yt2JUSoktYaGOR1RDh6uUqtPsUFqHEO57nUjkBpiX-ojQd3pnaeGofXCqkLVMdYyOJCurPrE9CQubNl4_yCIw"
+    },
+    {
+      "title": "UNIVERSAL REALITY • SD",
+      "poster": "http://slickmyeggs.lat:80/images/dsAt8cMDBjbP3mVNdeYR4bMDUi1Mytn0rKwqLq2B9S5VkWWaTgT0e0Qjx5NT7xW5.png",
+      "background": "",
+      "thumbnail": "",
+      "cinemeta_id": "",
+      "url": "http://163.176.129.162:80/auth/TCySYlHRH_TmWfaaGgfS22KdSBcaOZadPmgkw-4EjhKNHcLQz7Xoihn2q-ImtTFV-XIDE2GhAXABlczRvQ0o9W4FNAerWTkpqzzcEUjtf9Ll5zlZgfznaS9PqDeCAknLfBHQQNtG-Yj9UyLQu1k-ThBekGJnP3jzn7Ur2hmieG8ni8zUWeMSKCBOZkbKN4g_qQ-fq6787l-FUJvBzc-8gwNIyFFdj6RHlSZLGoHU_faWIbRCebZdiOgduenxDZcBI8b6ZJrEbiuSvZwXJSkcBvlXokd_stMNkRea2Lp0350OFZl30VP-EDCrT6cc3PcHZRVqjEi8thnyna8w5JBwmqDhyY9nqkESkWj3vP3WxZaIFc8uNV7D630UcDsxIuCRGAY4-wIiH8mIdgy2nvVIVfyuVNZ_rN6__wzD04IzpGCqbtfjOXl_hBfJsrgwMlsncKFjJS8cd5vorHgkt-QKMLLeDLEScHbIsXw86UypR9bAH59-EFssb6vJYeJgcKkvZ51hWmLPQ7f0Hu3q08eVr-ZeroU7g7UM_42Kl9MWmQcAhUEDjC9KyU3I_3btMOngCpCAlOJT6yy5Unw_5lS-hkOfyXK1bahZH3IqxnZYeB4SKirQ-0m9PJ1zycYRZT4ELWw7rVCUJBLTvm4xllAsFb7bgpMpahvkvYKy3NF1HSFLgMhK1An-rzJWSnpbhV0lANn0zBkxCyiEJFTtTR90UgSVbCDGEpl2Uil3V-upyzw"
+    },
+    {
+      "title": "UNIVERSAL TV FHD",
+      "poster": "https://i.ibb.co/jGPb9Hd/universalchannel.png",
+      "background": "",
+      "thumbnail": "",
+      "cinemeta_id": "",
+      "url": "http://163.176.129.162:80/auth/TCySYlHRH_TmWfaaGgfS23XZGXAnMJbgIt1ThYARkzGi1_IRflIX8dc8ldgXM1NMqyMU0BJwk83K96qKFJ3SCFAlGF0sy6O6Mvor7TPA2D4YqOOQNvvQuHXXqSegwcDOD5wN777R488XDZq8PFJ-47MifLuTtYQfTsU4msZdWYpDx11E7mbAewKQwbYqiEon7fDDmTL35uQx4Gt0sZq5khz3qs7HU7IX3y8utWsuQZzTjgQ0wjYxTG0riFxVVfum07tEQw1xjRH_uRT_--Tqp387jKjNHRDpqi3b2Sp_IGWKFA1CumLIR_7DfCrAMUmGX2QH-RTqr_3x3xtMgKF8yifiKchnM7tcL4pV52eGLzMGqTJkShEgIIWORcXXGmMHdZMJWTqJMVEDumqFOkIumUx563wRT-IMAwU-hJTp718uZP4iBELomM91ildkDmn3u3LuxnPl7x_42zDXMjdtgA_aSDD-ztNDYf1uINfC0X85r_4D0eZYUdAPlfG4LB3RrRJUuTP7dkSBvvD-gOy-EOAoaKSRcMyZuLRxP45FDcvEcsBZLkJi_6TwcGIfFZxENmNT2RU8yP3pAoS3UUpYXHOko8-UYb8HJ4ulUvZJTq1PNW1NCAtdHaUECekbGv6Jsd6t3H-HfNITlOqUfM8WbNmiIVNu2SzFtIBn0m4uCqTR2i7uvt-68aTA6AKMYazJfmo_zCr8hXkhNnIcZaSUIqHNXHfB0AR9wPlwb5Ikawo"
+    },
+    {
+      "title": "UNIVERSAL TV HD",
+      "poster": "https://i.ibb.co/jGPb9Hd/universalchannel.png",
+      "background": "",
+      "thumbnail": "",
+      "cinemeta_id": "",
+      "url": "http://163.176.129.162:80/auth/TCySYlHRH_TmWfaaGgfS20ovcKqjsEzYXDHOalfy-IcZ4f2a84YuUFkThodhjwyAl0IJojOIrJrk3P_s8Rm8QQfLp333gUFeGGK7zfqqqqEG4lgs7QV4FDqNViKynpv1NEYeyLWGzJQChQgTg6BvdhcND4LerQuI5Nxl-FDealdaitfNUEKWvoDUK0nfBJ-G6n4TJc9UCXSTVHBk9_u-tkNWDWcU_KPR2sXx0t_QcV8v-7q232gaSeixYwknx4Fv5NWdfWAtsmbYZUUNiaBJrDKVYinKAY09-c7fT9bZdsDM2KzJNKISXxdAIUJTSnzi5gTd5N7WZhSmjo5tHITfFV6QSZFPm4eBwjNcN9BtF93xQFz0NMoQ3t1BSYKQM_v6M8QAU0oWVvSj-83JWLMbbdFivku4lNHAFI5Xm4PRBvjXiNiccH_7CzTD2oHA3YvYcNYOx9Wn5AE1UVgRIE9eZpAWpsqnFEOHErL14Xbut8MT9vTUFqUov38xmlsL394oJhjYP5gegon9n3zVHDheUhltfFOTwigFPE3Y0fcy-bbiOhhISqEGubBwPP52kpUuCSDzQzg50Bkpa3I88CIW1KU-I4Dk3nzQw71pipcLBeRgYNYCt3e8SfSf9uf8hLp5M5JXSyrx6-xivFqY1n7cO9qHKRHlrupSCvRKyLbg18snPEu9x3r4l2aWLvx21tu-mEDrRW54C6zFeMq6AI_6ZO3epYxxxX-zEEB3pA12ecc"
+    },
+    {
+      "title": "UNIVERSAL TV SD",
+      "poster": "https://i.ibb.co/jGPb9Hd/universalchannel.png",
+      "background": "",
+      "thumbnail": "",
+      "cinemeta_id": "",
+      "url": "http://163.176.129.162:80/auth/TCySYlHRH_TmWfaaGgfS20uvy5aih46P_sx28_hxKA7SXuAgh2ZNj5pHoIz4PYcrIor_XViKX-lT9h9-ag3IH_yihFkBNDSFJ0nvG4cctXuWC4w78BpTGff8jkqMPKs2qzvyNOF4YQVZ2jOXM3IF6odKnOSKE-zwD36YRHbnhAnQ-gvK2KtWe-z9GEksHJepq3S76IyeUW3AU-s6exsBnl6aaSScouVLNg29E7Ag28wJJfbQlTQnNR-YHKMYhsCiPDMt4MwwCTylmIRJlL6l0zqHl4xI7lgXn9mtHoeceG7NUTbAPR_5LlXJKvdJZ5A7bW57P52hck1C9kt0o2E3arBQkA-_0eo4XMySZWhp_haYiFw1Biw1Z10Eg3AQD4t_uTHr6mn_hE-xzUVXV9laZmM_qDx7L0oJSRbYSyLh5Hl2aXgbRiSNfsTRbDfgkLg39MIRHzRqnGKdhAVAHhYCB51xLcrLExP5e5gkB-s7_rqZZWIwitKbo63nbNSMOnwy6h-QRz14BW7fzcZYQeVX6n_Ge_rqsMIbU_VkU9d0RTf1JoZE_-sAWhj7KWt4WyR9Rr7lGpjkG5tGLMGX8qE-H8W8JKSmkknwTS0YgJkuHan4Phiymh_8zxcsBXhbkq0W7QJoOa83rVvJYFovQMVoseGqjRgxx3fi6pmBkoBpT7kw3xybxSVty2hUqzvrxebk_z3xUPFYxeDJaZ55aASgAIkOh2F_Gg-hIGHhqzq9fg4"
+    },
+    {
+      "title": "USA HD",
+      "poster": "http://slickmyeggs.lat:80/images/dsAt8cMDBjbP3mVNdeYR4fSjMo4yweaK2RjjzkRQchQMY3GsECHoMKrsko0yA9n6.png",
+      "background": "",
+      "thumbnail": "",
+      "cinemeta_id": "",
+      "url": "http://163.176.129.162:80/auth/TCySYlHRH_TmWfaaGgfS2xC9nGHyBt5WaZpfYmOv2nTazaBobVY-gPZaF9TwHnM5jrLjMldTQ-aHomLFn0B3eMPANZ20N6cIF7kcaBi8hOsHhGF-Bay0PmN3cqGjsk5dvj633zsUTgwslIrUw3NJ_-Whzjtf9AVJVFi34DwrR345eRoFjl0Uajjc7tJgmRnJ0d6gu7nYONJVOOv1vUCA_fVN4OqU03upj07US5sESR6Ce9HuLCzD35pHH2HNIV1j812U0DZXBl2hNAAr1ngzaV036wZbBEzrvChKDHEbMuKfpxJEtvdR2tJpKmCfbrpB_LjVffyIqyxe-uYvyq4yvxjrK75qya6eapL8lJSwbktVR598qIJD2N-o13ANY_f7FGAhiIz_U3Go619QOOl05fQLCBdZ0ihTCX8Etue-hDRlDtyn2IS9LTSBjVWLo_ifTvqFFiDBSRoKamAasUt8p69NI5Z79kXbqP2GiJVwlPn6vbPn16SOm9OD9xwDPF_Q4sYm_pgs17FuEiSCgCOur2Cw59Ec5xqf8WjOmflaEziRpKCxpIUsbMHxNSDd39zssHEqCpbIVLJ7UzKyFfKYFf8EVZzv9EttEuzUorkk6bgfNQIGCdmzdI8Z4L4cX7IJU_inVDaBYljljXqoyLIetT256Ix4y0gO0HC9JoYLV19tHi6_NTzpmdLtTQ0aH8jLe-xQrene0OHpdxZWHrmDZ7PAj14sesSY6wcWr2lsHDI"
+    },
+    {
+      "title": "USA SD",
+      "poster": "http://slickmyeggs.lat:80/images/dsAt8cMDBjbP3mVNdeYR4fSjMo4yweaK2RjjzkRQchQMY3GsECHoMKrsko0yA9n6.png",
+      "background": "",
+      "thumbnail": "",
+      "cinemeta_id": "",
+      "url": "http://163.176.129.162:80/auth/TCySYlHRH_TmWfaaGgfS22iUWBtVRKJVIoNBkizdZWmgtt5gqjxYWBpH0z0g_8h780MuUQkVV81yN6jbj-r3Mq4oLV_aKm2AueaQEOszxjtl0dooCqETlgY3y-tiy_o41TmW360WzPK-g3pXf4CLDdPP-ODhxGXQF8UQttJFj7QKHXBSieZaCpZMedAq4V27FuvmI9KMONtMVGRAHQxNviUB2chMFeykAFDy4LksuVdjwhMnX1ON3hnDZtF6Bff9LmkbzJIIkQD6OqGRLal9rUU__ZsEqPMH-5GF7mOkVnd1xU0tRxVSGyDuvYlzRbrkXF7akF6rnaEAmxcXEeRkxCx3ftOn8SXrivuE9MkYf6Etp2IOkP-p5gRkf9fasxQuS7gxRg9Xb4xIE5OI4Jm2Z_Ka20s9JJ8XeD3j7DrZYsWybIrDDiepeCdMYO3xL2MOvpcRDGQE3Vg9o1T_HD6_XjwN6LfyGMMsI4oqx85gQNXQMj0AKAiNjduJ8uyNHQYNzL2iXbyRJuSOcE5u3j9mhMFLasKnHvhhyw42ymgk_3DSkoYMFijgi-IkdnLWU7KmK1EVDlZAGHD5g65QJW3zzBrx8gHkaXk27fMvuOHlosdsS1neW_5U1K1ugWJ2kt6txdElD-aFcma4S2barY1evQ-vHoaUCEaUrkz-jBJIcmo0JunnbxswG6vbsH8fjGv40s1Sb4OYxrViJsSUgdBTgQ"
+    },
+    {
+      "title": "WARNER TV FHD",
+      "poster": "http://slickmyeggs.lat:80/images/dsAt8cMDBjbP3mVNdeYR4dIwwblfOEtUMqae2-smoefvqI827VJIQ9kVH6Nw3WZj.png",
+      "background": "",
+      "thumbnail": "",
+      "cinemeta_id": "",
+      "url": "http://163.176.129.162:80/auth/TCySYlHRH_TmWfaaGgfS29D2JBdthPHEU0OcI5PSBRzuQ2Zwujw9DPLkZB3h0fMEBwOvN3sKDcpjrRfHjs4FVOEEhYfjWUP4CqdMDoyYeobrzYyITnjWqgIIVMSRHiaVnxkU9QPS9nZndP8ZLxc9kABqbqCDbbEcRRvou-LrWnS-A3YzhgPFu_SlsU6aSYeZUZKX-VKXcA6tjLWaVPuRlMpX1HfBS167atUkNmk-2C7OAf7ub4T6jd8MOaNB0P4SWF_j7fhP9BykGZEPBLmURyd0vxOsdbK6yFQy65UN2g2Ov7m1cVYGvDiTvJe-NIDSjHz0jnIsoJPyf1y2mbPrka4p_4ndcWTHL2yUINe9FvQnKUbIp_NeufOAfUBDPsMRec3COTz7VnkOMgBu11ieAmw_G1Yr0F9UD3tOafNvwtKk2yle4q9pcOVEqzv37WcWIAhoHwzwlPCaE78dk_qHGaGkfOB7qHf2S9JOkVJe3Qlw9usGNzp0GJA8lNoswtzV2Mo0IR5zsbZG96Yng1de9pF4X8XT5cERQdXypejuJRG-a1PQEgGYCEj0VagEB8e_dfjNDVBLXfGuwVOHvm_yLzEnf7oLZ11uT1y0IypouiwCEWDV-XqVdCu28d0TkGKrdhh_dIwQbnlgWLbb5HkJyZGLwfRm4Ojd6T_ZD9dy7uMRufsO3JED5o5iwK-gyzXoorFbPoFfOaX0Tuq3nU6dKFFzUgMwOWo82RdZ0D_a6m0"
+    },
+    {
+      "title": "WARNER TV SD",
+      "poster": "http://slickmyeggs.lat:80/images/dsAt8cMDBjbP3mVNdeYR4dIwwblfOEtUMqae2-smoefvqI827VJIQ9kVH6Nw3WZj.png",
+      "background": "",
+      "thumbnail": "",
+      "cinemeta_id": "",
+      "url": "http://163.176.129.162:80/auth/TCySYlHRH_TmWfaaGgfS20eWjl8ls5hAg5iPs3vXQt_dcEOvS363gm_TmEQEGs62ssuAzS2dBE-95ErV5vL3mcaGWWEbiRnaun0KBunNHT3ZY7DrUNsBO182ahw2QGTyU4svB7YqLRyLuFuuW4GrYbi_RlNR_ZcFsABl4VMyfovnL5L8DVZMfFPUDFnCLs02QQyOsANvFYq2aLxzykXrsnxjIcyI8zvMKskdLKZ96f8U1uuMib86IiCCqSFudcRfR5KUOb1-_YJC-WzNcKhhmH5cV682JiUUeWkf-Vh0iTNiAX6xQWReIt3ep45KUTes5Uu_t-rTWtRQiEqfryWs0uL2vomu1u2wzNjzo5wQg9ox8SvEKl_vC3fnLqai95MpVKTJWgKRoft4FLvHhGJcTuWlyw06y_BDfZHb2VhPGySFKbl5zBVdTbbza5_GEPZZo3Zn2gg08usyFoeRcKeM-awQNZt-P-7clydJTvILs3JKzS-KIiuy_Wi1LWJW1mKRKm95at9LslXSJu9ZAH20ZIbM6CWVZ9yanl8iqv9oyYr3sCY-PAExyiTu6QGCbT6VX7VT1Vd5LRvmQ-E6x2fiye3y40JtQnaErxBOSVnZe8gdvhg3frXcL17iQRtoIM8mAw3p-h-fmSQODuCZNkn3dYRJJaJOn3RYn6f6C1FAON7VAh7O7YdNFsGAug9pzHPLfuIJy84ZaSHC5nrPKrXW2g"
+    }
+  ],
   "series": [
     {
       "title": "Toy Boy",
-      "poster": "http://image.tmdb.org/t/p/w1280/iCoZYStfH4oPOBpbC3U6lrUgr3A.jpg",
+      "poster": "http://image.tmdb.org/t/p/w1280/zYwuoopSYaZUHRweTnuRExXynZE.jpg",
       "background": "",
       "cinemeta_id": "",
       "seasons": [
         {
           "number": 1,
           "episodes": [
+            {
+              "number": 1,
+              "title": "Toy Boy S01E01",
+              "thumbnail": "",
+              "url": "http://lively-moon-4c4c.dasdqw3r4t56u65yerwewd.workers.dev/t/1796959389.99b2faa56baa88f480906eaa6cb7fe94fa2b1059ed157dbf7db5285a799820aa/u/Bhruno-VODFULL/e1.AIBPXsqixlGOzpr4HrmWOiwdzW3JRZSGBFSXpvW7iqgd94V4-bYW-ricorz6VAzq-1CQZdpjn7d3Mu7SGe5kJw"
+            },
             {
               "number": 5,
               "title": "Toy Boy S01E05",
